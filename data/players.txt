@@ -1,0 +1,61 @@
+# CLOUDEXIFY NEON NUMBER ARENA - PLAYER DATA FILE
+# Format version: 2.0
+# Each profile is stored in one labeled record block.
+TOTAL_PLAYERS=2
+
+============================================================
+BEGIN_PLAYER
+USERNAME=demo
+PASSWORD=demo123
+DISPLAY_NAME=Demo Intern
+RANK=Bronze
+TITLE=Lucky Beginner
+XP=240
+LEVEL=3
+COINS=310
+HINT_TOKENS=4
+WINS=2
+LOSSES=1
+BEST_SCORE=425
+BEST_ATTEMPTS=3
+CURRENT_STREAK=2
+BEST_STREAK=2
+TOTAL_GUESSES=16
+RATING=1035
+TOTAL_HINTS_USED=1
+TOTAL_COINS_EARNED=370
+LAST_REWARD_DAY=-1
+LAST_CHALLENGE_DAY=-1
+NEON_EFFECTS=ON
+ACHIEVEMENTS=First Victory|Sharp Shooter
+END_PLAYER
+============================================================
+
+============================================================
+BEGIN_PLAYER
+USERNAME=malik
+PASSWORD=malik123
+DISPLAY_NAME=Malik
+RANK=Rookie
+TITLE=New Challenger
+XP=30
+LEVEL=1
+COINS=170
+HINT_TOKENS=1
+WINS=1
+LOSSES=0
+BEST_SCORE=200
+BEST_ATTEMPTS=6
+CURRENT_STREAK=1
+BEST_STREAK=1
+TOTAL_GUESSES=6
+RATING=1000
+TOTAL_HINTS_USED=0
+TOTAL_COINS_EARNED=170
+LAST_REWARD_DAY=-1
+LAST_CHALLENGE_DAY=-1
+NEON_EFFECTS=ON
+ACHIEVEMENTS=First Victory
+END_PLAYER
+============================================================
+

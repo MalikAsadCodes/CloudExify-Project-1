@@ -1,0 +1,4 @@
+# CLOUDEXIFY NUMBER GUESSER - ADMIN SETTINGS
+# These are demonstration credentials for an internship project.
+USERNAME=admin
+PASSWORD=CloudExify123

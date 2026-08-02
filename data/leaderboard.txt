@@ -1,0 +1,32 @@
+# CLOUDEXIFY NEON NUMBER ARENA - LEADERBOARD
+# Entries are ordered from highest to lowest score.
+TOTAL_SCORES=3
+
+----------------------------------------------------
+BEGIN_SCORE
+MATCH_ID=3
+USERNAME=demo
+DIFFICULTY=Medium
+MODE=Ranked
+SCORE=425
+ATTEMPTS=3
+END_SCORE
+----------------------------------------------------
+BEGIN_SCORE
+MATCH_ID=1
+USERNAME=demo
+DIFFICULTY=Easy
+MODE=Classic
+SCORE=250
+ATTEMPTS=5
+END_SCORE
+----------------------------------------------------
+BEGIN_SCORE
+MATCH_ID=4
+USERNAME=malik
+DIFFICULTY=Easy
+MODE=Classic
+SCORE=200
+ATTEMPTS=6
+END_SCORE
+----------------------------------------------------
